@@ -29,6 +29,8 @@ export function LocalBusinessJsonLd() {
       },
     ],
     currenciesAccepted: 'USD',
+    priceRange: '$$$',
+    logo: `${site}/favicon-192.png`,
     image: [`${site}/og-image.jpg`],
     // NOTE: aggregateRating / review markup intentionally omitted. Google
     // prohibits self-serving review snippets on your own LocalBusiness. Re-add

@@ -173,6 +173,13 @@ export default function FleetPage() {
             intro="Count people and big suitcases, then read across. When in doubt between two, take the bigger car — nobody enjoys a suitcase on their lap to JFK."
           />
           <TextTable caption="Which vehicle class to choose for your group and luggage" head={['Your group', 'Book']} rows={chooser} />
+          <p className="mt-6 text-sm text-brand-muted">
+            Booking by the hour? See the hourly rate for each car on the{' '}
+            <Link href="/pricing" className="font-semibold text-brand-accent hover:underline">
+              pricing page
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

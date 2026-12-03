@@ -275,9 +275,14 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
-          <Link href="/fleet" className="mt-8 inline-block font-display text-sm font-bold text-brand-accent hover:underline">
-            See the full fleet →
-          </Link>
+          <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
+            <Link href="/fleet" className="inline-block font-display text-sm font-bold text-brand-accent hover:underline">
+              See the full fleet →
+            </Link>
+            <Link href="/pricing" className="inline-block font-display text-sm font-bold text-brand-accent hover:underline">
+              How our prices work →
+            </Link>
+          </div>
         </div>
       </section>
 

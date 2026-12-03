@@ -80,6 +80,13 @@ export default function BookLayout({ children }: { children: React.ReactNode }) 
           <SectionHeading id="book-faq-heading" eyebrow="FAQ" title="Booking questions" />
           <FaqList faqs={faqs} />
           <p className="mt-8 text-sm text-brand-muted">
+            Hourly rates for every car are on our{' '}
+            <Link href="/pricing" className="font-semibold text-brand-accent hover:underline">
+              pricing page
+            </Link>
+            .
+          </p>
+          <p className="mt-3 text-sm text-brand-muted">
             Rather talk to someone?{' '}
             <Link href="/contact" className="font-semibold text-brand-accent hover:underline">
               Contact us

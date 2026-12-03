@@ -7,11 +7,15 @@ const services = [
   { href: '/services/airport/jfk', label: 'JFK Car Service' },
   { href: '/services/airport/lga', label: 'LaGuardia Car Service' },
   { href: '/services/airport/ewr', label: 'Newark Airport Car Service' },
+  { href: '/services/airport/hpn', label: 'Westchester Airport (HPN)' },
+  { href: '/services/airport/teb', label: 'Teterboro Airport (TEB)' },
   { href: '/services/long-distance', label: 'Long-Distance Car Service' },
   { href: '/services/routes/nyc-to-philadelphia', label: 'NYC to Philadelphia' },
   { href: '/services/routes/nyc-to-washington-dc', label: 'NYC to Washington, DC' },
+  { href: '/services/routes/nyc-to-hamptons', label: 'NYC to the Hamptons' },
   { href: '/services/areas/new-jersey', label: 'New Jersey Car Service' },
   { href: '/services/areas/connecticut', label: 'Connecticut Car Service' },
+  { href: '/services/areas/queens', label: 'Queens Car Service' },
 ];
 
 const company = [
