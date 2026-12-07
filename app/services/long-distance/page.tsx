@@ -12,7 +12,7 @@ import { ogDefaults } from '@/lib/og';
 const path = '/services/long-distance';
 const title = 'Long-Distance Car Service from NYC | Black Car Service';
 const description =
-  'Private long-distance car service from New York City to Philadelphia, Washington DC, New Jersey and Connecticut. One car, one driver, door to door.';
+  'Long-distance black car service from New York City to Philadelphia, Washington DC, New Jersey and Connecticut. One car, one driver, door to door.';
 const bookHref = '/book?service=point-to-point';
 
 export const metadata: Metadata = {

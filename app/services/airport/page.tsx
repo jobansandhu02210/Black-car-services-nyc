@@ -13,7 +13,7 @@ import { ogDefaults } from '@/lib/og';
 const path = '/services/airport';
 const title = 'NYC Airport Car Service: JFK, LGA & EWR | Black Car Service';
 const description =
-  'Compare JFK, LaGuardia and Newark by drive time, terminals and rail links, then book a private car to or from any of them. Flight-tracked pickups, 24/7.';
+  'Compare JFK, LaGuardia and Newark by drive time, terminals and rail links, then book a black car to or from any of them. Flight-tracked pickups, 24/7.';
 
 export const metadata: Metadata = {
   title: { absolute: title },

@@ -12,7 +12,7 @@ import { releaseRobots } from '@/lib/page-release';
 const path = '/services/airport/hpn';
 const title = 'Westchester Airport (HPN) Car Service | Black Car Service';
 const description =
-  'Private car service to and from Westchester County Airport (HPN): Manhattan, Greenwich, Stamford and White Plains, plus private flights. Book 24/7.';
+  'Private black car service to and from Westchester County Airport (HPN): Manhattan, Greenwich, Stamford and White Plains, plus private flights. Book 24/7.';
 const bookHref = `/book?service=point-to-point&dropoff=${encodeURIComponent('Westchester County Airport (HPN), White Plains, NY')}`;
 
 export const metadata: Metadata = {

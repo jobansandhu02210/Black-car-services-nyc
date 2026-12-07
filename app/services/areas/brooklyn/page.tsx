@@ -12,7 +12,7 @@ import { releaseRobots } from '@/lib/page-release';
 const path = '/services/areas/brooklyn';
 const title = 'Brooklyn Car Service to JFK, LGA & Newark | Black Car Service';
 const description =
-  'Private car service from Williamsburg, Park Slope, DUMBO, Bay Ridge and all of Brooklyn to JFK, LaGuardia and Newark, or on to NJ, Philadelphia and DC.';
+  'Private black car service from Williamsburg, Park Slope, DUMBO, Bay Ridge and all of Brooklyn to JFK, LaGuardia and Newark, or on to NJ, Philadelphia and DC.';
 const bookHref = '/book?service=airport';
 
 export const metadata: Metadata = {

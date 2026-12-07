@@ -30,7 +30,7 @@ import { ogDefaults } from '@/lib/og';
 const path = '/services/airport/jfk';
 const title = 'JFK Car Service to & from NYC | Black Car Service';
 const description =
-  'Private car service between JFK and Manhattan, Brooklyn, New Jersey and Connecticut. Flight-tracked pickups, every terminal, sedans and SUVs. Book 24/7.';
+  'Private black car service between JFK and Manhattan, Brooklyn, New Jersey and Connecticut. Flight-tracked pickups, every terminal, sedans and SUVs. Book 24/7.';
 
 export const metadata: Metadata = {
   title: { absolute: title },

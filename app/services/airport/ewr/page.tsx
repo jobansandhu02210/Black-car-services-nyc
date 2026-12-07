@@ -32,7 +32,7 @@ const path = airport.path;
 const bookHref = airportBookHref(airport);
 const title = 'Newark Airport Car Service (EWR) | Black Car Service';
 const description =
-  'Private car service between Newark Airport and Manhattan, Jersey City, Hoboken, Princeton and Philadelphia. Flight-tracked pickups at every terminal.';
+  'Private black car service between Newark Airport and Manhattan, Jersey City, Hoboken, Princeton and Philadelphia. Flight-tracked pickups at every terminal.';
 
 export const metadata: Metadata = {
   title: { absolute: title },

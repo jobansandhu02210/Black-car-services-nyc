@@ -13,7 +13,7 @@ import { releaseRobots } from '@/lib/page-release';
 const path = '/services/routes/nyc-to-boston';
 const title = 'NYC to Boston Car Service, Door to Door | Black Car Service';
 const description =
-  'Private car service from New York City to Boston, Cambridge and Logan Airport: about four to four and a half hours, one driver, no train or flight changes.';
+  'Private black car service from New York City to Boston, Cambridge and Logan Airport: about 4 to 4.5 hours with one driver and no train or flight changes.';
 const bookHref = `/book?service=point-to-point&dropoff=${encodeURIComponent('Boston, MA')}`;
 
 export const metadata: Metadata = {

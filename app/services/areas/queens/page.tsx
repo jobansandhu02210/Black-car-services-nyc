@@ -12,7 +12,7 @@ import { releaseRobots } from '@/lib/page-release';
 const path = '/services/areas/queens';
 const title = 'Queens Car Service to JFK & LaGuardia | Black Car Service';
 const description =
-  'Private car service from anywhere in Queens to JFK, LaGuardia and Newark, into Manhattan, or on to Long Island, Connecticut and Philadelphia.';
+  'Private black car service from anywhere in Queens to JFK, LaGuardia and Newark, into Manhattan, or on to Long Island, Connecticut and Philadelphia.';
 const bookHref = '/book?service=airport';
 
 export const metadata: Metadata = {

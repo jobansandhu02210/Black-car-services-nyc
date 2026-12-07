@@ -12,7 +12,7 @@ import { releaseRobots } from '@/lib/page-release';
 const path = '/services/areas/westchester';
 const title = 'Westchester Car Service to JFK, LGA & Newark | Black Car Service';
 const description =
-  'Private car service from Scarsdale, Rye, Bronxville, Chappaqua, Tarrytown and all of Westchester County to LaGuardia, JFK, Newark and Manhattan.';
+  'Private black car service from Scarsdale, Rye, Bronxville, Chappaqua, Tarrytown and all of Westchester County to LaGuardia, JFK, Newark and Manhattan.';
 const bookHref = '/book?service=airport';
 
 export const metadata: Metadata = {

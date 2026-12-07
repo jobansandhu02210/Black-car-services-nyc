@@ -10,7 +10,7 @@ import { FLEET_CLASSES, SPRINTER_HOURLY_RATE } from '@/lib/fleet';
 import { ogDefaults } from '@/lib/og';
 
 const path = '/pricing';
-const title = 'Car Service Prices & Hourly Rates | Black Car Service';
+const title = 'NYC Car Service Prices & Hourly Rates | Black Car Service';
 const description =
   'How Black Car Service prices a ride: one trip estimate based on distance and vehicle, hourly rates from $110, and no surge pricing. Get your price online.';
 
@@ -85,7 +85,7 @@ export default function PricingPage() {
         crumbs={[{ name: 'Home', href: '/' }, { name: 'Pricing' }]}
         eyebrow="Prices and rates"
         idPrefix="pricing"
-        h1="Car Service Prices"
+        h1="NYC Car Service Prices"
         answer={`${SITE_NAME} prices every ride the same way: the driving distance and the vehicle you choose, shown as one trip estimate before you book. Hourly bookings start at $${FLEET_CLASSES[0].hourlyRate} an hour. There is no surge pricing.`}
         ctaHref="/book"
         ctaLabel="See my price"

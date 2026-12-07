@@ -12,7 +12,7 @@ import { releaseRobots } from '@/lib/page-release';
 const path = '/services/areas/manhattan';
 const title = 'Manhattan Car Service to JFK, LGA & Newark | Black Car Service';
 const description =
-  'Private car service from any Manhattan address to JFK, LaGuardia and Newark, plus hourly rides around town and long trips to NJ, CT, Philadelphia and DC.';
+  'Private black car service from any Manhattan address to JFK, LaGuardia and Newark, plus hourly rides and long trips to NJ, CT, Philadelphia and DC.';
 const bookHref = '/book?service=airport';
 
 export const metadata: Metadata = {

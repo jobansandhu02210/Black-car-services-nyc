@@ -12,7 +12,7 @@ import { ogDefaults } from '@/lib/og';
 const path = '/services/routes/nyc-to-philadelphia';
 const title = 'NYC to Philadelphia Car Service | Black Car Service';
 const description =
-  'Private car service from New York City to Philadelphia: about 2 hours door to door to Center City, University City, the Main Line or PHL. Book 24/7.';
+  'Private black car service from New York City to Philadelphia: about 2 hours door to door to Center City, University City, the Main Line or PHL. Book 24/7.';
 const bookHref = `/book?service=point-to-point&dropoff=${encodeURIComponent('Philadelphia, PA')}`;
 
 export const metadata: Metadata = {

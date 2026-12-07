@@ -32,7 +32,7 @@ const path = airport.path;
 const bookHref = airportBookHref(airport);
 const title = 'LaGuardia Car Service (LGA) to & from NYC | Black Car Service';
 const description =
-  'Private car service between LaGuardia and Manhattan, Brooklyn, Queens, Connecticut and New Jersey. Terminals A, B and C, flight-tracked pickups. Book 24/7.';
+  'Private black car service between LaGuardia and Manhattan, Brooklyn, Queens, Connecticut and New Jersey. Terminals A, B and C, flight-tracked pickups.';
 
 export const metadata: Metadata = {
   title: { absolute: title },

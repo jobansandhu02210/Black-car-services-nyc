@@ -12,7 +12,7 @@ import { ogDefaults } from '@/lib/og';
 const path = '/services/areas/connecticut';
 const title = 'Connecticut Car Service to & from NYC | Black Car Service';
 const description =
-  'Private car service between New York City and Connecticut: Greenwich, Stamford, Westport, New Haven and Hartford, plus LaGuardia and JFK. Book 24/7.';
+  'Private black car service between New York City and Connecticut: Greenwich, Stamford, Westport, New Haven and Hartford, plus LaGuardia and JFK. Book 24/7.';
 const bookHref = '/book?service=point-to-point';
 
 export const metadata: Metadata = {

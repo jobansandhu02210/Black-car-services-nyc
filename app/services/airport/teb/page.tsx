@@ -12,7 +12,7 @@ import { releaseRobots } from '@/lib/page-release';
 const path = '/services/airport/teb';
 const title = 'Teterboro Airport (TEB) Car Service | Black Car Service';
 const description =
-  'Private car service for Teterboro Airport (TEB) private jet flights: Manhattan in about 30 minutes, FBO pickups timed to your arrival. Book 24/7.';
+  'Private black car service for Teterboro Airport (TEB) private jet flights: Manhattan in about 30 minutes, FBO pickups timed to your arrival. Book 24/7.';
 const bookHref = `/book?service=point-to-point&dropoff=${encodeURIComponent('Teterboro Airport, Teterboro, NJ')}`;
 
 export const metadata: Metadata = {

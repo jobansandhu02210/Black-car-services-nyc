@@ -13,7 +13,7 @@ import { releaseRobots } from '@/lib/page-release';
 const path = '/services/routes/nyc-to-hamptons';
 const title = 'NYC to the Hamptons Car Service | Black Car Service';
 const description =
-  'Private car service from New York City to the Hamptons: Westhampton, Southampton, East Hampton, Sag Harbor and Montauk, door to door. Book ahead for summer.';
+  'Private black car service from New York City to the Hamptons: Westhampton, Southampton, East Hampton, Sag Harbor and Montauk, door to door. Book 24/7.';
 const bookHref = `/book?service=point-to-point&dropoff=${encodeURIComponent('Southampton, NY')}`;
 
 export const metadata: Metadata = {

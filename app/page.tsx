@@ -307,6 +307,13 @@ export default function HomePage() {
           >
             Start a booking
           </Link>
+          <p className="mt-6 text-brand-muted">
+            Want to know who will be driving you?{' '}
+            <Link href="/about" className="font-semibold text-brand-accent hover:underline">
+              Read about our black car service
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

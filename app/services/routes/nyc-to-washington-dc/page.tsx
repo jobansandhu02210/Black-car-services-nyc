@@ -12,7 +12,7 @@ import { ogDefaults } from '@/lib/og';
 const path = '/services/routes/nyc-to-washington-dc';
 const title = 'NYC to Washington DC Car Service | Black Car Service';
 const description =
-  'Private car service from New York City to Washington, DC: about 4 to 4.5 hours door to door to Capitol Hill, Downtown, Georgetown or Arlington.';
+  'Private black car service from New York City to Washington, DC: about 4 to 4.5 hours door to door to Capitol Hill, Downtown, Georgetown or Arlington.';
 const bookHref = `/book?service=point-to-point&dropoff=${encodeURIComponent('Washington, DC')}`;
 
 export const metadata: Metadata = {

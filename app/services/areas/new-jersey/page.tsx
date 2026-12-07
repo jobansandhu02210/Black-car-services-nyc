@@ -12,7 +12,7 @@ import { ogDefaults } from '@/lib/og';
 const path = '/services/areas/new-jersey';
 const title = 'New Jersey Car Service to & from NYC | Black Car Service';
 const description =
-  'Private car service between New York City and New Jersey: Jersey City, Hoboken, Montclair, Morristown, Princeton and the Shore, plus Newark Airport.';
+  'Private black car service between New York City and New Jersey: Jersey City, Hoboken, Montclair, Morristown, Princeton and the Shore, plus Newark Airport.';
 const bookHref = '/book?service=point-to-point';
 
 export const metadata: Metadata = {

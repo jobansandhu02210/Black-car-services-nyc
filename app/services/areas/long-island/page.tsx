@@ -12,7 +12,7 @@ import { releaseRobots } from '@/lib/page-release';
 const path = '/services/areas/long-island';
 const title = 'Long Island Car Service: Nassau & Suffolk | Black Car Service';
 const description =
-  'Private car service from Nassau and Suffolk County to JFK, LaGuardia, Newark and Manhattan: Great Neck, Garden City, Huntington, Long Beach and more.';
+  'Private black car service from Nassau and Suffolk County to JFK, LaGuardia, Newark and Manhattan: Great Neck, Garden City, Huntington, Long Beach and more.';
 const bookHref = '/book?service=airport';
 
 export const metadata: Metadata = {
